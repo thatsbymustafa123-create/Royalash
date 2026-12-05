@@ -1,0 +1,5 @@
+# Replace https://your-royalash-domain.example with your production domain before deploying.
+User-agent: *
+Allow: /
+
+Sitemap: https://your-royalash-domain.example/sitemap.xml

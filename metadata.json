@@ -1,0 +1,6 @@
+{
+  "name": "ROYALASH — Mystery in Every Drop",
+  "description": "Discover ROYALASH, a contemporary luxury fragrance house where elegance, emotion, and individuality meet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
